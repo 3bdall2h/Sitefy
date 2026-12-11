@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>Sitefy | Websites for Restaurants & Cafés</title>
+<meta name="claude:search" content="Landing page of a small web agency that builds websites for restaurants and cafés in Egypt. Bilingual English/Arabic, three pricing plans, and a live demo of a client cafe menu with an admin panel (login, add product with photo, edit prices). Excel services are listed as coming soon.">
+<meta name="description" content="Sitefy creates elegant, bilingual websites for restaurants and cafés in Egypt. Your website. Your rules.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1020'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23c9a96e' font-family='Georgia'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<div id="gate">
+  <div class="logo" id="glogo" aria-label="Sitefy"></div>
+  <div class="langs">
+    <button class="btn" data-l="en">English</button>
+    <button class="btn" data-l="ar">العربية</button>
+  </div>
+</div>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top">Sitefy</a>
+  <div class="links"><a href="#about" data-i="n_about"></a><a href="#services" data-i="n_serv"></a><a href="#demo" data-i="n_demo"></a><a href="#plans" data-i="n_plans"></a><a href="#contact" data-i="n_contact"></a></div>
+  <button class="btn sm" id="swap">EN / ع</button>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <h1 data-i="h1"></h1>
+    <p data-i="h1p"></p>
+    <div class="cta"><a class="btn fill" href="#plans" data-i="cta1"></a><a class="btn" href="#demo" data-i="cta2"></a></div>
+  </div>
+  <div class="mock" aria-hidden="true">
+    <div class="bar"><i></i><i></i><i></i></div>
+    <div class="row">Flat White <b>65</b></div>
+    <div class="row">Croissant <b>55</b></div>
+    <div class="row">Cheesecake <b>90</b></div>
+  </div>
+</div></header>
+
+<section id="about"><div class="wrap">
+  <h2 data-i="a_h"></h2>
+  <p class="lead" data-i="a_p"></p>
+  <div class="cols">
+    <div class="box"><h3 data-i="a1h"></h3><p data-i="a1p"></p></div>
+    <div class="box"><h3 data-i="a2h"></h3><p data-i="a2p"></p></div>
+    <div class="box"><h3 data-i="a3h"></h3><p data-i="a3p"></p></div>
+  </div>
+</div></section>
+
+<section id="services" style="padding-top:0"><div class="wrap">
+  <h2 data-i="s_h"></h2>
+  <div class="cols">
+    <div class="box"><h3 data-i="s1h"></h3><p data-i="s1p"></p></div>
+    <div class="box"><h3 data-i="s2h"></h3><p data-i="s2p"></p></div>
+    <div class="box dim"><h3><span data-i="s3h"></span><span class="soon" data-i="soon"></span></h3><p data-i="s3p"></p></div>
+  </div>
+</div></section>
+
+<section class="demo" id="demo"><div class="wrap">
+  <h2 data-i="d_h"></h2>
+  <p class="lead" data-i="d_p"></p>
+  <div class="tabs">
+    <button class="tab on" data-t="site" data-i="t1"></button>
+    <button class="tab" data-t="admin" data-i="t2"></button>
+  </div>
+  <div class="frame" id="frame"></div>
+</div></section>
+
+<section id="plans"><div class="wrap">
+  <h2 data-i="p_h"></h2>
+  <p class="lead" data-i="p_p"></p>
+  <div class="plans">
+    <div class="plan"><h3 data-i="pl1"></h3><div class="price">1,500 <small data-i="egp"></small></div>
+      <ul><li data-i="f1a"></li><li data-i="f1b"></li><li data-i="f1c"></li><li data-i="f1d"></li><li data-i="f1e"></li></ul>
+      <button class="btn" data-plan="Starter" data-i="start"></button></div>
+    <div class="plan pop"><div class="tag" data-i="best"></div><h3 data-i="pl2"></h3><div class="price">3,000 <small data-i="egp"></small></div>
+      <ul><li data-i="f2a"></li><li data-i="f2b"></li><li data-i="f2c"></li><li data-i="f2d"></li><li data-i="f2e"></li><li data-i="f2f"></li><li data-i="f2g"></li></ul>
+      <button class="btn fill" data-plan="Pro" data-i="start"></button></div>
+    <div class="plan"><h3 data-i="pl3"></h3><div class="price">5,500 <small data-i="egp"></small></div>
+      <ul><li data-i="f3a"></li><li data-i="f3b"></li><li data-i="f3c"></li><li data-i="f3d"></li><li data-i="f3e"></li><li data-i="f3f"></li><li data-i="f3g"></li></ul>
+      <button class="btn" data-plan="Premium" data-i="start"></button></div>
+  </div>
+</div></section>
+
+<section id="contact" style="padding-top:0"><div class="wrap">
+  <h2 data-i="c_h"></h2>
+  <p class="lead" data-i="c_p"></p>
+  <div class="cols">
+    <a class="box" href="https://wa.me/201159382005" target="_blank" rel="noopener"><h3>WhatsApp</h3><p dir="ltr" style="color:var(--ink);font-size:20px;margin-bottom:6px">01159382005</p><p data-i="c1p"></p></a>
+    <a class="box" href="https://discord.gg/JBkceqVyhc" target="_blank" rel="noopener"><h3>Discord</h3><p data-i="c2p"></p></a>
+    <a class="box" href="mailto:official.abdallah4@gmail.com"><h3>Email</h3><p dir="ltr" style="color:var(--ink);font-size:18px;margin-bottom:6px;overflow-wrap:anywhere">official.abdallah4@gmail.com</p><p data-i="c3p"></p></a>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><p data-i="foot"></p></div></footer>
+
+<div class="ov" id="ov"><div class="modal" role="dialog" aria-modal="true">
+  <div>
+    <h3 id="mt"></h3>
+    <div class="drop"><label><input type="file" id="mf" accept="image/*"><span data-i="upl"></span></label></div>
+    <div class="fld"><span data-i="m_name"></span><input id="mn"></div>
+    <div class="fld"><span data-i="m_cat"></span><select id="mc"><option value="Coffee">☕ Coffee</option><option value="Tea">🍵 Tea</option><option value="Pastry">🥐 Pastry</option><option value="Dessert">🍰 Dessert</option><option value="Drinks">🥤 Drinks</option><option value="Food">🍕 Food</option></select></div>
+    <div class="fld"><span data-i="m_price"></span><input id="mp" type="number" min="0"></div>
+    <div class="btns"><button class="gh" id="mx" data-i="cancel"></button><button class="or" id="ms" data-i="save"></button></div>
+  </div>
+  <div class="prev"><h3 data-i="prev"></h3><div class="ph" id="pi"></div><b id="pn"></b><div class="pr" style="color:var(--or);font-weight:700" id="pp"></div></div>
+</div></div>
+<div class="ov" id="cv"><div class="pick" role="dialog" aria-modal="true"><h3 data-i="pk_h"></h3><p class="lead" style="margin-bottom:18px"><span data-i="pk_p"></span> <b id="pkplan"></b></p>
+<a class="box" id="pk_wa" target="_blank" rel="noopener"><h3>WhatsApp</h3><p data-i="c1p"></p></a>
+<a class="box" id="pk_dc" target="_blank" rel="noopener"><h3>Discord</h3><p data-i="c2p"></p></a>
+<a class="box" id="pk_em"><h3>Email</h3><p dir="ltr" style="overflow-wrap:anywhere">official.abdallah4@gmail.com</p></a>
+<button class="btn" id="cx" data-i="cancel" style="width:100%;margin-top:6px"></button></div></div>
+<div id="toast"></div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
